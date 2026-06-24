@@ -139,11 +139,11 @@ span{
     width: 300px;
     height: auto;
     transform: translate(50px, 20px) rotate(15deg);
-    animation: floatAndScalero 4s ease-in-out infinite;
+    animation: orbit 4s ease-in-out infinite;
     
 }
 
-@keyframes floatAndScalero {
+@keyframes orbit {
    0% {
     transform: translateY(0px) rotate(15deg);
    }
